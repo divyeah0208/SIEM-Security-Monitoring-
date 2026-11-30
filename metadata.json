@@ -1,0 +1,6 @@
+{
+  "name": "SIEM Security Monitoring & Threat Detection Lab",
+  "description": "Interactive Splunk-based SIEM security monitoring, Windows/Linux log processing, SPL threat detection, MITRE ATT&CK mapping, alert investigation, and technical lab reporting environment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
